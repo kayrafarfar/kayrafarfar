@@ -1,0 +1,104 @@
+{
+  "username": "kayrafarfar",
+  "name": "KAYRA",
+  "role": "Student & indie builder",
+  "location": "Konya, Turkey",
+  "mascot": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "building DEMOINTEL, a Python CS2 demo parser and spatial telemetry pipeline",
+      "date": "today"
+    },
+    {
+      "message": "working on my CERN BL4S 2027 physics research proposal",
+      "date": "this week"
+    },
+    {
+      "message": "shipped win-gaming-optimizer, a Windows 10/11 gaming and latency optimization tool",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "published osm-tactical-assistant guide for Online Soccer Manager",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "init: student developer building tools, games, and research projects",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    "HTML",
+    "Node.js",
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "CSS",
+    "React",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "SQLite",
+    "Unity",
+    "PowerShell",
+    "Tailwind CSS",
+    "Linux",
+    "Markdown"
+  ],
+  "projects": [
+    {
+      "name": "win-gaming-optimizer",
+      "url": "https://github.com/kayrafarfar/win-gaming-optimizer",
+      "description": "Hardware-aware Windows 10/11 gaming and latency optimization tool with rollback support.",
+      "language": "PowerShell",
+      "tags": ["windows", "optimization", "cs2"]
+    },
+    {
+      "name": "osm-tactical-assistant",
+      "url": "https://github.com/kayrafarfar/osm-tactical-assistant",
+      "description": "English tactical AI assistant guide for Online Soccer Manager.",
+      "language": "Markdown",
+      "tags": ["ai", "tactics", "gaming"]
+    },
+    {
+      "name": "cop31-shipment024-desktop",
+      "url": "https://github.com/ArteLumen/cop31-shipment024-desktop",
+      "description": "COP31-themed environmental detective desktop game prototype.",
+      "language": "JavaScript",
+      "tags": ["game-dev", "desktop", "detective"]
+    },
+    {
+      "name": "DEMOINTEL",
+      "url": "https://github.com/kayrafarfar/DEMOINTEL",
+      "description": "Python-based Counter-Strike 2 demo parser and spatial telemetry pipeline.",
+      "language": "Python",
+      "tags": ["python", "cs2", "telemetry"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/kayrafarfar",
+      "icon": "github"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#F6F3FA",
+      "border": "#E2D9EE",
+      "text": "#1A1026",
+      "secondary": "#6B5B7E",
+      "squares": ["#EAE3F3", "#D5C1EE", "#B28CE2", "#8B5CF6", "#5B21B6"],
+      "mascot": ["#F1EAF9", "#E0D0F4", "#C9ADE9", "#B28CE2", "#8B5CF6", "#6D28D9", "#4C1D95"],
+      "languages": ["#8B5CF6", "#A78BFA", "#6D28D9", "#C4B5FD", "#5B21B6", "#7C3AED", "#9F7AEA", "#B794F4", "#4C1D95", "#D6BCFA"]
+    },
+    "dark": {
+      "card": "#110B18",
+      "border": "#2A1D3A",
+      "text": "#F6F3FA",
+      "secondary": "#9E8BB5",
+      "squares": ["#1E132B", "#3B1E66", "#6D28D9", "#8B5CF6", "#C4B5FD"],
+      "mascot": ["#F5F3FF", "#DDD6FE", "#C4B5FD", "#A78BFA", "#8B5CF6", "#6D28D9", "#3B1E66"],
+      "languages": ["#C4B5FD", "#A78BFA", "#8B5CF6", "#DDD6FE", "#7C3AED", "#B794F4", "#9F7AEA", "#D6BCFA", "#6D28D9", "#EDE9FE"]
+    }
+  }
+}
